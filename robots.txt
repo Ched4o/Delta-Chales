@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.deltachales.com.br/sitemap.xml
+Sitemap: https://pousadadeltachales.com.br/sitemap.xml
